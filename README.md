@@ -56,9 +56,4 @@ Then open [http://localhost:8410](http://localhost:8410).
 
 ---
 
-## 4. Physical Database Design Notes (`hashed_password`)
 
-- **Tables Modified:** `public.employee` and `public.member` in `database.sql`.
-- **Column Definition:** `hashed_password character varying(255) NOT NULL`.
-- **Hashing & Storage Rationale:** Passwords are hashed using **Bcrypt** with cost factor `10` ($2^{10}$ key-stretching rounds) and a unique 128-bit cryptographic salt per user (`60`-character modular crypt output `$2b$10$...`). `VARCHAR(255)` stores the exact byte length (`61` bytes on PostgreSQL heap pages with 1-byte short `varlena` header, zero blank-padding overhead) while accommodating future hash algorithm upgrades.
-- **Indexing:** Authentication lookups leverage existing B-tree unique indexes `employee_email_key` (`UNIQUE (email)`) and `member_email_key` (`UNIQUE (email)`), providing $O(\log N)$ index scans without sequential table scans.
