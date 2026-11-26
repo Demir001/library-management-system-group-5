@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library Management System</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231E3A2F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Authentication Portals (Member Reader Sign-In & Staff Administration Sign-In) -->
+  <div id="auth-root"></div>
+
+  <!-- Authenticated Application Workspace -->
+  <div id="app-root" class="hidden"></div>
+
+  <!-- Slide-over Detail / CRUD Drawer -->
+  <div id="drawer-scrim" class="overlay-scrim"></div>
+  <aside id="crud-drawer" class="drawer-panel" aria-hidden="true"></aside>
+
+  <!-- Delete Confirmation Modal -->
+  <div id="confirm-modal-root" class="hidden"></div>
+
+  <!-- Bottom-Right Toast Notification Stack -->
+  <div id="toast-root" class="toast-stack" aria-live="polite"></div>
+
+  <script src="js/mock-data.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/icons.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
