@@ -45,9 +45,9 @@ services:
       PGUSER: admin
       PGPASSWORD: admin123
       PGDATABASE: library
-      PORT: 8410
+      PORT: 80
     ports:
-      - "8410:8410"
+      - "80:8410"
     depends_on:
       postgres:
         condition: service_healthy
