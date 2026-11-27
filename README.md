@@ -4,8 +4,7 @@ A full-stack Library Management System built with **PostgreSQL 17**, **Node.js /
 
 ---
 # Live Preview
-http://16.170.255.247/
-http://341library.site
+https://341library.site/
 
 ---
 ## 1. Running the Project with Docker (Single Command)
