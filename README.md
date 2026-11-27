@@ -18,7 +18,7 @@ docker compose up --build
 *(Or simply `docker compose up` on subsequent runs.)*
 
 ### Application & Database Addresses
-- **Web Application URL:** [http://localhost:8410](http://localhost:80)
+- **Web Application URL:** [http://localhost:80](http://localhost:80)
 - **pgAdmin 4 Interface:** [http://localhost:5050](http://localhost:5050) (`admin@admin.com` / `admin123`)
 - **PostgreSQL 17 Host Port:** `localhost:5433` (`DB: library`, `User: admin`, `Password: admin123`)
 
@@ -56,7 +56,7 @@ Read-only access to the Catalog, Physical Shelf Availability, and Authors/Publis
 npm install
 npm start
 ```
-Then open [http://localhost:8410](http://localhost:80).
+Then open [http://localhost:80](http://localhost:80).
 
 ---
 
