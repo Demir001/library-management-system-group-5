@@ -47,7 +47,7 @@ services:
       PGDATABASE: library
       PORT: 80
     ports:
-      - "80:8410"
+      - "80:80"
     depends_on:
       postgres:
         condition: service_healthy
