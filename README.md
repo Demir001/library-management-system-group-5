@@ -1,9 +1,13 @@
-# CMPE 341 — Library Management System (Atheneum)
+# CMPE 341 — Library Management System 
 
 A full-stack Library Management System built with **PostgreSQL 17**, **Node.js / Express (`pg` + `bcryptjs`)**, and a clean **HTML5 / CSS3 / Vanilla JavaScript** web interface, containerized for single-command reproduction with Docker Compose.
 
 ---
+#Live Preview
+http://16.170.255.247/
+http://341library.site
 
+---
 ## 1. Running the Project with Docker (Single Command)
 
 After cloning the repository, start the PostgreSQL 17 database (auto-initialized with `database.sql` schema and sample data), pgAdmin 4, and the Web Application with a single command:
