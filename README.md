@@ -49,14 +49,5 @@ Read-only access to the Catalog, Physical Shelf Availability, and Authors/Publis
 
 ---
 
-## 3. Running Locally Without Docker (Optional)
-
-```bash
-npm install
-npm start
-```
-Then open [http://localhost:80](http://localhost:80).
-
----
 
 
